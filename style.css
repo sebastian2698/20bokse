@@ -1,0 +1,261 @@
+/* ******************INDSTILLINGER For opgave 1-20*************** */
+/* ***************Det er herunder du skal rette:***************** */
+
+/*-------------------------------boks 1--------------------------------*/
+
+.box1 .content {
+  /*Her styles teksten*/
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.6rem;
+  text-shadow: 2px 7px 15px magenta;
+}
+
+/*-------------------------------boks 2--------------------------------*/
+
+.box2 .content {
+  /*Her styles teksten*/
+  font-weight: 100;
+  font-size: large;
+  font-family: sans-serif;
+}
+
+/*-------------------------------boks 3--------------------------------*/
+
+.box3 .content {
+  /*Her styles teksten*/
+
+  text-indent: 20%;
+  text-shadow: 2px 7px 15px rgb(40, 109, 92);
+  font-size: x-large;
+  color: rgb(40, 131, 71);
+}
+.box3 .content p::first-letter {
+}
+
+/*-------------------------------boks 4--------------------------------*/
+
+.box4 .content {
+  /*Her styles teksten*/
+  text-transform: lowercase;
+  font-size: x-large;
+  color: firebrick;
+}
+
+/*-------------------------------boks 5--------------------------------*/
+
+@font-face {
+  /*Her har jeg skrevet @font-face koden for dig - i den næste opgave skal du selv skrive den*/
+  color: #ffffff;
+
+  font-family;
+  src: url("elriolobo/elriott2-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.box5 .content {
+  /*Her skriver du koden og bruger fonten (minFont)*/font-family:
+}
+
+/*-------------------------------boks 6--------------------------------*/
+
+@font-face {
+  /*Minder om forrige eksempel - husk at bruge et andet navn*/
+}
+@font-face {
+  font-family: "russianoregular";
+  src: url("/russiano/russiano-webfont.woff2") format("woff2"),
+    url("/russiano/russiano-webfont.woff2") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.box6 .content {
+  /*Her skriver du koden og bruger fonten (minAndenFont)*/
+}
+
+/*-------------------------------boks 7--------------------------------*/
+
+.box7 .content {
+  /*Her bruger du fonten (husk at linke til google-fonten i head i din html)*/font-family:
+  color: aqua;
+}
+
+/*-------------------------------boks 8--------------------------------*/
+
+.box8 .content {
+  /*Her bruger du google-fonten (som du linker til i din html)*/
+}
+
+/*-------------------------------boks 9--------------------------------*/
+
+.box9 .content {
+  /*Her styles teksten*/
+  line-height: normal;
+  font-size: large;
+  background-color: #d3ffb1;
+}
+
+/*-------------------------------boks 10--------------------------------*/
+
+.box10 .content {
+  /*Her styles teksten*/
+  letter-spacing: 1.1px;
+
+  font-size: larger;
+}
+
+/*-------------------------------boks 11--------------------------------*/
+
+.box11 .content a {
+  /*Her styles dit link*/
+  font-weight: bold;
+  text-decoration: dotted;
+  color: rgb(255, 102, 0);
+}
+
+/*-------------------------------boks 12--------------------------------*/
+
+.box12 .content {
+  /*Her indsættes baggrundsbillede vha. background-image og background-size */
+  background-size: cover;
+  background-image: url(himmel.jpeg);
+
+  /*Her styles teksten*/
+  color: brown;
+  font-weight: bold;
+  font-size: xx-large;
+}
+
+/*-------------------------------boks 13--------------------------------*/
+
+.box13 .content {
+  /*Her styles teksten (størrelse og "weight")*/
+
+  font-weight: bolder;
+  font-size: xxx-large;
+  background-clip: text;
+
+  /*Her indsættes baggrundsbillede vha. background-image og background-size */
+  background-size: cover;
+  background-image: url(himmel.jpeg);
+
+  /*Her indsættes baggrundsbilledet som fyld i teksten og teksten gøres transparent*/
+  color: transparent;
+}
+
+/*-------------------------------boks 14--------------------------------*/
+
+.box14 .content {
+  /*Her indsættes gradient vha. background-image*/
+  background: linear-gradient(magenta, #bbbb78, #ff3333);
+
+  /*Her styles teksten*/
+  color: silver;
+  text-align: right;
+  font-style: italic;
+  font-size: xx-large;
+}
+
+/*-------------------------------boks 15--------------------------------*/
+
+.box15 .content {
+  /*Her indsættes de to baggrunde vha. background separeret af komma - husk at den der skal ligge øverst skal stå først*/
+  background: radial-gradient(#8a2387, #e94057, #f27121);
+
+  /* størrelse på de to baggrunde separeret af komma */
+  background-size: auto;
+
+  /* skal baggrundsbilledet gentages? */
+  background-repeat: repeat;
+
+  /* Hvor skal baggrundsbilledet placeres? */
+  background-position: center;
+
+  /*Her styles teksten*/
+  font-size: x-large;
+  color: #ffffff;
+}
+
+/*-------------------------------boks 16--------------------------------*/
+
+.box16 .content {
+  /*Her indsættes gradient vha. background-image*/
+  background: repeating-radial-gradient(black, maroon, pink, white 50px);
+}
+
+/*-------------------------------boks 17--------------------------------*/
+
+.box17 .content {
+  /*Kode som flexer indholdet*/
+  display: flex;
+  justify-content: space-around;
+  /*Kode som sætter baggrundsbillede (himmel.jpg ind)    */
+  background-image: url(himmel.jpeg);
+  background-size: contain;
+}
+
+/*Kunne gøres smartere, men så blev det lidt for besværligt for de studerende:*/
+
+.box17 .content .kvadrat1 {
+  /*Styling af de to bokse: width, height og border*/
+  width: 100px;
+  height: 100px;
+  border: 1px dashed magenta;
+
+  /*Indsæt selv blomsten med background-image og background-size*/
+  background-size: cover;
+  background-image: url(blomst.png);
+
+  /*Baggrundsfarve*/
+  background-color: yellow;
+}
+
+.box17 .content .kvadrat2 {
+  /*Styling af de to bokse: width, height og border*/
+  width: 100px;
+  height: 100px;
+  border: 1px dashed magenta;
+
+  /*Indsæt blomsten med background-image og background-size*/
+  background-image: url(blomst.png);
+  background-size: cover;
+
+  /*Baggrundsfarve*/
+  background-color: yellowgreen;
+}
+
+/*-------------------------------boks 18--------------------------------*/
+
+.box18 .content {
+  /*Kode som flexer indholdet*/
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  /*Indsæt blåt baggrundsbillede*/
+  background-image: url(blue.jpeg);
+  background-size: cover;
+}
+
+.box18 .content .kvadrat {
+  /*Styling af boksen: width & height*/
+  background-size: cover;
+  background-image: url(blo);
+
+  /*Indsæt blomsten med background-image og background-size*/
+  background-image: url(blomst.png);
+  background-size: cover;
+
+  /*Brug filter så blomsten får en sepia toning*/
+  filter: sepia();
+}
+
+/*-------------------------------boks 19--------------------------------*/
+
+/*Her kan du lave din egen styling*/
+
+
+/*-------------------------------boks 20--------------------------------*/
+
+/*Her kan du lave din egen gradient*/
